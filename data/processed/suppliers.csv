@@ -1,0 +1,21 @@
+supplier_id,supplier_name,category,country,tier,contract_start,contract_end,payment_terms
+SUP-001,Apex Components Ltd,Raw Materials,Germany,1,2022-01-01,2027-12-31,30
+SUP-002,TechNova Systems,IT Hardware,USA,1,2022-01-01,2027-12-31,30
+SUP-003,GlobalFreight Co,Logistics,Netherlands,1,2022-01-01,2027-12-31,60
+SUP-004,Meridian Consulting,Professional Services,UK,1,2022-01-01,2027-12-31,45
+SUP-005,BrightStar Marketing,Marketing,USA,2,2022-01-01,2027-12-31,45
+SUP-006,FacilityPro Services,Facilities,Canada,2,2022-01-01,2027-12-31,45
+SUP-007,Zenith Raw Materials,Raw Materials,China,1,2022-01-01,2027-12-31,30
+SUP-008,DataPath IT Solutions,Software Licenses,India,2,2022-01-01,2027-12-31,30
+SUP-009,PrimeLogistics Asia,Logistics,Singapore,2,2022-01-01,2027-12-31,90
+SUP-010,Innovate Labs,Lab Supplies,Switzerland,1,2022-01-01,2027-12-31,30
+SUP-011,PackSmart Industries,Packaging,Mexico,2,2022-01-01,2027-12-31,30
+SUP-012,CoreMRO Supplies,MRO,USA,2,2022-01-01,2027-12-31,30
+SUP-013,Strategic Partners Inc,Consulting,UK,1,2022-01-01,2027-12-31,45
+SUP-014,CloudSoft Solutions,Software Licenses,USA,1,2022-01-01,2027-12-31,45
+SUP-015,EcoMaterials Corp,Raw Materials,Brazil,3,2022-01-01,2027-12-31,30
+SUP-016,FastTrack Courier,Logistics,Germany,3,2022-01-01,2027-12-31,45
+SUP-017,NovaTech Hardware,IT Hardware,Taiwan,2,2022-01-01,2027-12-31,90
+SUP-018,Reliable Facilities,Facilities,Australia,3,2022-01-01,2027-12-31,45
+SUP-019,TravelEase Corp,Travel,USA,3,2022-01-01,2027-12-31,90
+SUP-020,PrecisionParts GmbH,Raw Materials,Germany,1,2022-01-01,2027-12-31,60

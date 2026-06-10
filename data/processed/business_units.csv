@@ -1,0 +1,13 @@
+bu_id,bu_name,region,bu_head,budget_usd
+BU-001,North America Operations,North America,Sarah Chen,45000000.0
+BU-002,EMEA Manufacturing,EMEA,James Müller,38000000.0
+BU-003,APAC Distribution,APAC,Priya Nair,29000000.0
+BU-004,Global IT Infrastructure,Global,Marcus Johnson,22000000.0
+BU-005,Latin America Sales,LATAM,Carlos Rivera,18000000.0
+BU-006,Corporate Real Estate,Global,Emma Williams,15000000.0
+BU-007,R&D / Innovation,North America,Dr. Aisha Patel,31000000.0
+BU-008,Logistics & Fleet,Global,Tom Bergström,24000000.0
+BU-009,Customer Experience,EMEA,Fatima Al-Hassan,12000000.0
+BU-010,Sustainability & ESG,Global,Lena Hoffman,8000000.0
+BU-011,Digital Transformation,APAC,Wei Zhang,19000000.0
+BU-012,Finance & Compliance,Global,Robert Kim,11000000.0
